@@ -50,9 +50,9 @@ def analytical_row(
 def fixture_rows() -> list[dict[str, str | int]]:
     rows = []
     for year, a_production, a_yield in (
-        (2022, "1,000", "10"),
-        (2023, "1,100", "11"),
-        (2025, "1,200", "12"),
+        (2022, "1000", "10"),
+        (2023, "1100", "11"),
+        (2025, "1200", "12"),
     ):
         rows.append(
             analytical_row(

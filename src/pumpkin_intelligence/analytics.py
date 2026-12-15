@@ -247,7 +247,6 @@ def run_analytics(
             str(input_file),
             header=True,
             all_varchar=True,
-            nullstr="",
         ).create_view("analytical")
         invalid_rows = connection.execute(_sql_text("validate_analytical.sql")).fetchone()[0]
         if invalid_rows:
