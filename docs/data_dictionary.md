@@ -25,3 +25,17 @@ The processed dataset is `data/processed/pumpkin_analytical.csv`.
 ## Coverage and keys
 
 The analytical grain is one row per `(year, geographic_label)`. Geographic coverage is uneven across years and is not filled with invented observations. `OTHER STATES` remains an explicit source label and does not receive a State ANSI code. `source_record_count` reconciles the wide output to the input long-form records.
+
+## SQL analytical outputs
+
+The DuckDB outputs under `data/processed/analytics/` use state-year records,
+except `coverage.csv`, which also reports the preserved `OTHER STATES` label.
+`state_year_analytics.csv` exposes USDA-reported acreage, production and yield,
+plus reported production rank and acreage multiplied by reported yield. The
+latter is a consistency check, not an observed measure.
+
+`year_over_year.csv` reports changes only where the previous record is exactly
+the preceding calendar year and both corresponding values are reported.
+`coverage.csv` counts observed geography and reported measure values. The
+concentration output's shares and HHI use only named states with reported
+production in that year. They do not represent national shares or totals.
