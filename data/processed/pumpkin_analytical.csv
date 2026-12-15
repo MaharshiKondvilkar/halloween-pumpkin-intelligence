@@ -1,0 +1,243 @@
+year,geographic_identifier,geographic_label,harvested_acres,harvested_acres_status,production_cwt,production_cwt_status,yield_cwt_per_acre,yield_cwt_per_acre_status,source_row_numbers,source_record_count
+2000,06,CALIFORNIA,5900,reported,1800000,reported,305,reported,710|711|712,3
+2000,17,ILLINOIS,8900,reported,3636000,reported,410,reported,713|714|715,3
+2000,26,MICHIGAN,4400,reported,704000,reported,160,reported,716|717|718,3
+2000,36,NEW YORK,5700,reported,1140000,reported,200,reported,719|720|721,3
+2000,39,OHIO,5600,reported,925000,reported,165,reported,722|723|724,3
+2000,42,PENNSYLVANIA,6400,reported,1090000,reported,170,reported,725|726|727,3
+2001,06,CALIFORNIA,6100,reported,1464000,reported,240,reported,692|693|694,3
+2001,17,ILLINOIS,8500,reported,3192000,reported,375,reported,695|696|697,3
+2001,26,MICHIGAN,4400,reported,528000,reported,120,reported,698|699|700,3
+2001,36,NEW YORK,6400,reported,1344000,reported,210,reported,701|702|703,3
+2001,39,OHIO,5900,reported,944000,reported,160,reported,704|705|706,3
+2001,42,PENNSYLVANIA,6500,reported,988000,reported,150,reported,707|708|709,3
+2002,06,CALIFORNIA,5500,reported,1540000,reported,280,reported,674|675|676,3
+2002,17,ILLINOIS,9300,reported,2988000,reported,320,reported,677|678|679,3
+2002,26,MICHIGAN,6800,reported,816000,reported,120,reported,680|681|682,3
+2002,36,NEW YORK,6300,reported,1071000,reported,170,reported,683|684|685,3
+2002,39,OHIO,5600,reported,924000,reported,165,reported,686|687|688,3
+2002,42,PENNSYLVANIA,7500,reported,1170000,reported,155,reported,689|690|691,3
+2003,06,CALIFORNIA,4900,reported,1225000,reported,250,reported,656|657|658,3
+2003,17,ILLINOIS,7900,reported,3258000,reported,410,reported,659|660|661,3
+2003,26,MICHIGAN,7300,reported,1022000,reported,140,reported,662|663|664,3
+2003,36,NEW YORK,5300,reported,742000,reported,140,reported,665|666|667,3
+2003,39,OHIO,6400,reported,1088000,reported,170,reported,668|669|670,3
+2003,42,PENNSYLVANIA,7500,reported,750000,reported,100,reported,671|672|673,3
+2004,06,CALIFORNIA,5200,reported,1404000,reported,270,reported,638|639|640,3
+2004,17,ILLINOIS,12500,reported,4572000,reported,365,reported,641|642|643,3
+2004,26,MICHIGAN,7200,reported,1008000,reported,140,reported,644|645|646,3
+2004,36,NEW YORK,6300,reported,819000,reported,130,reported,647|648|649,3
+2004,39,OHIO,6200,reported,1116000,reported,180,reported,650|651|652,3
+2004,42,PENNSYLVANIA,7600,reported,1216000,reported,160,reported,653|654|655,3
+2005,06,CALIFORNIA,5500,reported,1595000,reported,290,reported,620|621|622,3
+2005,17,ILLINOIS,12900,reported,4967000,reported,385,reported,623|624|625,3
+2005,26,MICHIGAN,5200,reported,754000,reported,145,reported,626|627|628,3
+2005,36,NEW YORK,5300,reported,795000,reported,150,reported,629|630|631,3
+2005,39,OHIO,7400,reported,1332000,reported,180,reported,632|633|634,3
+2005,42,PENNSYLVANIA,7500,reported,1313000,reported,175,reported,635|636|637,3
+2006,06,CALIFORNIA,5300,reported,1325000,reported,250,reported,602|603|604,3
+2006,17,ILLINOIS,12700,reported,4918000,reported,385,reported,605|606|607,3
+2006,26,MICHIGAN,5700,reported,855000,reported,150,reported,608|609|610,3
+2006,36,NEW YORK,5500,reported,798000,reported,145,reported,611|612|613,3
+2006,39,OHIO,6700,reported,1340000,reported,200,reported,614|615|616,3
+2006,42,PENNSYLVANIA,7800,reported,1248000,reported,160,reported,617|618|619,3
+2007,06,CALIFORNIA,5100,reported,1224000,reported,240,reported,584|585|586,3
+2007,17,ILLINOIS,13800,reported,5420000,reported,395,reported,587|588|589,3
+2007,26,MICHIGAN,6200,reported,713000,reported,115,reported,590|591|592,3
+2007,36,NEW YORK,6400,reported,1152000,reported,180,reported,593|594|595,3
+2007,39,OHIO,6600,reported,2013000,reported,305,reported,596|597|598,3
+2007,42,PENNSYLVANIA,7800,reported,936000,reported,120,reported,599|600|601,3
+2008,06,CALIFORNIA,5300,reported,1484000,reported,280,reported,566|567|568,3
+2008,17,ILLINOIS,12600,reported,4960000,reported,395,reported,569|570|571,3
+2008,26,MICHIGAN,6800,reported,986000,reported,145,reported,572|573|574,3
+2008,36,NEW YORK,5900,reported,1062000,reported,180,reported,575|576|577,3
+2008,39,OHIO,6100,reported,931000,reported,155,reported,578|579|580,3
+2008,42,PENNSYLVANIA,6700,reported,1240000,reported,185,reported,581|582|583,3
+2009,06,CALIFORNIA,5100,reported,1479000,reported,290,reported,548|549|550,3
+2009,17,ILLINOIS,12500,reported,4291000,reported,345,reported,551|552|553,3
+2009,26,MICHIGAN,6700,reported,737000,reported,110,reported,554|555|556,3
+2009,36,NEW YORK,6000,reported,750000,reported,125,reported,557|558|559,3
+2009,39,OHIO,7500,reported,1237000,reported,165,reported,560|561|562,3
+2009,42,PENNSYLVANIA,6300,reported,819000,reported,130,reported,563|564|565,3
+2010,06,CALIFORNIA,6200,reported,1984000,reported,320,reported,530|531|532,3
+2010,17,ILLINOIS,15100,reported,4274000,reported,285,reported,533|534|535,3
+2010,26,MICHIGAN,6800,reported,952000,reported,140,reported,536|537|538,3
+2010,36,NEW YORK,6800,reported,1462000,reported,215,reported,539|540|541,3
+2010,39,OHIO,6900,reported,1104000,reported,160,reported,542|543|544,3
+2010,42,PENNSYLVANIA,6700,reported,972000,reported,145,reported,545|546|547,3
+2011,06,CALIFORNIA,5400,reported,1674000,reported,310,reported,512|513|514,3
+2011,17,ILLINOIS,15900,reported,5204000,reported,325,reported,515|516|517,3
+2011,26,MICHIGAN,6800,reported,986000,reported,145,reported,518|519|520,3
+2011,36,NEW YORK,6300,reported,693000,reported,110,reported,521|522|523,3
+2011,39,OHIO,6800,reported,1122000,reported,165,reported,524|525|526,3
+2011,42,PENNSYLVANIA,5700,reported,1026000,reported,180,reported,527|528|529,3
+2012,06,CALIFORNIA,5500,reported,1870000,reported,340,reported,494|495|496,3
+2012,17,ILLINOIS,20200,reported,5563000,reported,275,reported,497|498|499,3
+2012,26,MICHIGAN,6300,reported,945000,reported,150,reported,500|501|502,3
+2012,36,NEW YORK,6300,reported,1071000,reported,170,reported,503|504|505,3
+2012,39,OHIO,6000,reported,1440000,reported,240,reported,506|507|508,3
+2012,42,PENNSYLVANIA,6200,reported,1147000,reported,185,reported,509|510|511,3
+2013,06,CALIFORNIA,5900,reported,1947000,reported,330,reported,476|477|478,3
+2013,17,ILLINOIS,20100,reported,5476000,reported,270,reported,479|480|481,3
+2013,26,MICHIGAN,6300,reported,978000,reported,155,reported,482|483|484,3
+2013,36,NEW YORK,6000,reported,960000,reported,160,reported,485|486|487,3
+2013,39,OHIO,6100,reported,1004000,reported,165,reported,488|489|490,3
+2013,42,PENNSYLVANIA,5900,reported,856000,reported,145,reported,491|492|493,3
+2014,06,CALIFORNIA,5800,reported,1798000,reported,310,reported,458|459|460,3
+2014,17,ILLINOIS,19800,reported,7458000,reported,375,reported,461|462|463,3
+2014,26,MICHIGAN,6100,reported,970000,reported,160,reported,464|465|466,3
+2014,36,NEW YORK,5200,reported,690000,reported,135,reported,467|468|469,3
+2014,39,OHIO,6300,reported,1053000,reported,165,reported,470|471|472,3
+2014,42,PENNSYLVANIA,5900,reported,1050000,reported,180,reported,473|474|475,3
+2015,06,CALIFORNIA,6100,reported,1464000,reported,240,reported,440|441|442,3
+2015,17,ILLINOIS,14700,reported,3179000,reported,215,reported,443|444|445,3
+2015,26,MICHIGAN,5000,reported,770000,reported,155,reported,446|447|448,3
+2015,36,NEW YORK,4400,reported,489000,reported,110,reported,449|450|451,3
+2015,39,OHIO,5500,reported,842000,reported,155,reported,452|453|454,3
+2015,42,PENNSYLVANIA,5200,reported,794000,reported,155,reported,455|456|457,3
+2016,06,CALIFORNIA,4800,reported,1296000,reported,270,reported,389|390|391,3
+2016,17,ILLINOIS,17400,reported,6786000,reported,390,reported,392|393|394,3
+2016,18,INDIANA,7000,reported,945000,reported,135,reported,395|396|397,3
+2016,26,MICHIGAN,5100,reported,790500,reported,155,reported,398|399|400,3
+2016,27,MINNESOTA,2000,reported,220000,reported,110,reported,401|402|403,3
+2016,34,NEW JERSEY,2000,reported,200000,reported,100,reported,404|405|406,3
+2016,36,NEW YORK,5700,reported,655500,reported,115,reported,407|408|409,3
+2016,37,NORTH CAROLINA,2900,reported,754000,reported,260,reported,410|411|412,3
+2016,39,OHIO,3500,reported,525000,reported,150,reported,413|414|415,3
+2016,41,OREGON,2100,reported,483000,reported,230,reported,416|417|418,3
+2016,OTHER_STATES,OTHER STATES,0,reported,0,reported,0,reported,419|420|421,3
+2016,42,PENNSYLVANIA,7000,reported,1190000,reported,170,reported,422|423|424,3
+2016,47,TENNESSEE,1400,reported,210000,reported,150,reported,425|426|427,3
+2016,48,TEXAS,4000,reported,1640000,reported,410,reported,428|429|430,3
+2016,51,VIRGINIA,3600,reported,612000,reported,170,reported,431|432|433,3
+2016,53,WASHINGTON,2900,reported,522000,reported,180,reported,434|435|436,3
+2016,55,WISCONSIN,3200,reported,352000,reported,110,reported,437|438|439,3
+2017,06,CALIFORNIA,4400,reported,1452000,reported,330,reported,341|342|343,3
+2017,17,ILLINOIS,17400,reported,6438000,reported,370,reported,344|345|346,3
+2017,18,INDIANA,6000,reported,960000,reported,160,reported,347|348|349,3
+2017,26,MICHIGAN,4900,reported,759500,reported,155,reported,350|351|352,3
+2017,27,MINNESOTA,1800,reported,162000,reported,90,reported,353|354|355,3
+2017,34,NEW JERSEY,2100,reported,199500,reported,95,reported,356|357|358,3
+2017,36,NEW YORK,5600,reported,588000,reported,105,reported,359|360|361,3
+2017,37,NORTH CAROLINA,2700,reported,567000,reported,210,reported,362|363|364,3
+2017,39,OHIO,3500,reported,595000,reported,170,reported,365|366|367,3
+2017,41,OREGON,2500,reported,450000,reported,180,reported,368|369|370,3
+2017,42,PENNSYLVANIA,6900,reported,1138500,reported,165,reported,371|372|373,3
+2017,47,TENNESSEE,1400,reported,124600,reported,89,reported,374|375|376,3
+2017,48,TEXAS,4500,reported,877500,reported,195,reported,377|378|379,3
+2017,51,VIRGINIA,3200,reported,720000,reported,225,reported,380|381|382,3
+2017,53,WASHINGTON,2600,reported,468000,reported,180,reported,383|384|385,3
+2017,55,WISCONSIN,2800,reported,420000,reported,150,reported,386|387|388,3
+2018,06,CALIFORNIA,4900,reported,1347500,reported,275,reported,293|294|295,3
+2018,17,ILLINOIS,11000,reported,5170000,reported,470,reported,296|297|298,3
+2018,18,INDIANA,5700,reported,1311000,reported,230,reported,299|300|301,3
+2018,26,MICHIGAN,5400,reported,1026000,reported,190,reported,302|303|304,3
+2018,27,MINNESOTA,1400,reported,427000,reported,305,reported,305|306|307,3
+2018,34,NEW JERSEY,1900,reported,123500,reported,65,reported,308|309|310,3
+2018,36,NEW YORK,5400,reported,442800,reported,82,reported,311|312|313,3
+2018,37,NORTH CAROLINA,2300,reported,253000,reported,110,reported,314|315|316,3
+2018,39,OHIO,3700,reported,666000,reported,180,reported,317|318|319,3
+2018,41,OREGON,2500,reported,675000,reported,270,reported,320|321|322,3
+2018,42,PENNSYLVANIA,5700,reported,655500,reported,115,reported,323|324|325,3
+2018,47,TENNESSEE,1600,reported,116800,reported,73,reported,326|327|328,3
+2018,48,TEXAS,4900,reported,1617000,reported,330,reported,329|330|331,3
+2018,51,VIRGINIA,5200,reported,1066000,reported,205,reported,332|333|334,3
+2018,53,WASHINGTON,2400,reported,300000,reported,125,reported,335|336|337,3
+2018,55,WISCONSIN,3700,reported,244200,reported,66,reported,338|339|340,3
+2019,06,CALIFORNIA,4700,reported,1198500,reported,255,reported,251|252|253,3
+2019,17,ILLINOIS,10900,reported,4196500,reported,385,reported,254|255|256,3
+2019,18,INDIANA,5300,reported,1298500,reported,245,reported,257|258|259,3
+2019,26,MICHIGAN,5400,reported,810000,reported,150,reported,260|261|262,3
+2019,36,NEW YORK,5000,reported,360000,reported,72,reported,263|264|265,3
+2019,37,NORTH CAROLINA,3100,reported,713000,reported,230,reported,266|267|268,3
+2019,39,OHIO,3500,reported,437500,reported,125,reported,269|270|271,3
+2019,41,OREGON,1900,reported,598500,reported,315,reported,272|273|274,3
+2019,OTHER_STATES,OTHER STATES,6500,reported,1834000,reported,282,reported,275|276|277,3
+2019,42,PENNSYLVANIA,6300,reported,661500,reported,105,reported,278|279|280,3
+2019,48,TEXAS,,suppressed,,suppressed,,suppressed,281|282|283,3
+2019,51,VIRGINIA,5600,reported,924000,reported,165,reported,284|285|286,3
+2019,53,WASHINGTON,2600,reported,442000,reported,170,reported,287|288|289,3
+2019,55,WISCONSIN,,suppressed,,suppressed,,suppressed,290|291|292,3
+2020,06,CALIFORNIA,3700,reported,999000,reported,270,reported,209|210|211,3
+2020,17,ILLINOIS,15700,reported,5573500,reported,355,reported,212|213|214,3
+2020,18,INDIANA,6000,reported,960000,reported,160,reported,215|216|217,3
+2020,26,MICHIGAN,5400,reported,864000,reported,160,reported,218|219|220,3
+2020,36,NEW YORK,4200,reported,525000,reported,125,reported,221|222|223,3
+2020,37,NORTH CAROLINA,2600,reported,117000,reported,45,reported,224|225|226,3
+2020,39,OHIO,3300,reported,346500,reported,105,reported,227|228|229,3
+2020,41,OREGON,2200,reported,517000,reported,235,reported,230|231|232,3
+2020,OTHER_STATES,OTHER STATES,0,reported,0,reported,0,reported,233|234|235,3
+2020,42,PENNSYLVANIA,6400,reported,672000,reported,105,reported,236|237|238,3
+2020,48,TEXAS,3700,reported,999000,reported,270,reported,239|240|241,3
+2020,51,VIRGINIA,4600,reported,828000,reported,180,reported,242|243|244,3
+2020,53,WASHINGTON,2500,reported,587500,reported,235,reported,245|246|247,3
+2020,55,WISCONSIN,2900,reported,223300,reported,77,reported,248|249|250,3
+2021,06,CALIFORNIA,4900,reported,1396500,reported,285,reported,170|171|172,3
+2021,17,ILLINOIS,15900,reported,6519000,reported,410,reported,173|174|175,3
+2021,18,INDIANA,7400,reported,1813000,reported,245,reported,176|177|178,3
+2021,26,MICHIGAN,5100,reported,892500,reported,175,reported,179|180|181,3
+2021,36,NEW YORK,4700,reported,705000,reported,150,reported,182|183|184,3
+2021,37,NORTH CAROLINA,3700,reported,292300,reported,79,reported,185|186|187,3
+2021,39,OHIO,3800,reported,722000,reported,190,reported,188|189|190,3
+2021,41,OREGON,2500,reported,612500,reported,245,reported,191|192|193,3
+2021,42,PENNSYLVANIA,6800,reported,816000,reported,120,reported,194|195|196,3
+2021,48,TEXAS,4500,reported,1080000,reported,240,reported,197|198|199,3
+2021,51,VIRGINIA,4700,reported,822500,reported,175,reported,200|201|202,3
+2021,53,WASHINGTON,2700,reported,607500,reported,225,reported,203|204|205,3
+2021,55,WISCONSIN,3300,reported,379500,reported,115,reported,206|207|208,3
+2022,06,CALIFORNIA,4900,reported,1323000,reported,270,reported,128|129|130,3
+2022,17,ILLINOIS,18700,reported,6732000,reported,360,reported,131|132|133,3
+2022,18,INDIANA,7000,reported,1785000,reported,255,reported,134|135|136,3
+2022,26,MICHIGAN,4900,reported,931000,reported,190,reported,137|138|139,3
+2022,36,NEW YORK,4600,reported,575000,reported,125,reported,140|141|142,3
+2022,37,NORTH CAROLINA,3900,reported,799500,reported,205,reported,143|144|145,3
+2022,39,OHIO,4200,reported,735000,reported,175,reported,146|147|148,3
+2022,41,OREGON,2800,reported,532000,reported,190,reported,149|150|151,3
+2022,OTHER_STATES,OTHER STATES,7300,reported,1793500,reported,246,reported,152|153|154,3
+2022,42,PENNSYLVANIA,5800,reported,812000,reported,140,reported,155|156|157,3
+2022,48,TEXAS,,suppressed,,suppressed,,suppressed,158|159|160,3
+2022,51,VIRGINIA,4100,reported,533000,reported,130,reported,161|162|163,3
+2022,53,WASHINGTON,3000,reported,840000,reported,280,reported,164|165|166,3
+2022,55,WISCONSIN,,suppressed,,suppressed,,suppressed,167|168|169,3
+2023,06,CALIFORNIA,5100,reported,1530000,reported,300,reported,86|87|88,3
+2023,17,ILLINOIS,15400,reported,6930000,reported,450,reported,89|90|91,3
+2023,18,INDIANA,6500,reported,1462500,reported,225,reported,92|93|94,3
+2023,26,MICHIGAN,4500,reported,787500,reported,175,reported,95|96|97,3
+2023,36,NEW YORK,3800,reported,307800,reported,81,reported,98|99|100,3
+2023,37,NORTH CAROLINA,4200,reported,714000,reported,170,reported,101|102|103,3
+2023,39,OHIO,4000,reported,800000,reported,200,reported,104|105|106,3
+2023,41,OREGON,,suppressed,,suppressed,,suppressed,107|108|109,3
+2023,OTHER_STATES,OTHER STATES,5100,reported,1199500,reported,235,reported,110|111|112,3
+2023,42,PENNSYLVANIA,5400,reported,918000,reported,170,reported,113|114|115,3
+2023,48,TEXAS,,suppressed,,suppressed,,suppressed,116|117|118,3
+2023,51,VIRGINIA,4600,reported,483000,reported,105,reported,119|120|121,3
+2023,53,WASHINGTON,2800,reported,490000,reported,175,reported,122|123|124,3
+2023,55,WISCONSIN,2900,reported,348000,reported,120,reported,125|126|127,3
+2024,06,CALIFORNIA,4700,reported,1057500,reported,225,reported,44|45|46,3
+2024,17,ILLINOIS,14400,reported,4536000,reported,315,reported,47|48|49,3
+2024,18,INDIANA,7100,reported,1597500,reported,225,reported,50|51|52,3
+2024,26,MICHIGAN,5100,reported,1045500,reported,205,reported,53|54|55,3
+2024,36,NEW YORK,4000,reported,460000,reported,115,reported,56|57|58,3
+2024,37,NORTH CAROLINA,4100,reported,451000,reported,110,reported,59|60|61,3
+2024,39,OHIO,4500,reported,675000,reported,150,reported,62|63|64,3
+2024,41,OREGON,,suppressed,,suppressed,,suppressed,65|66|67,3
+2024,OTHER_STATES,OTHER STATES,6400,reported,1587500,reported,248,reported,68|69|70,3
+2024,42,PENNSYLVANIA,6800,reported,1088000,reported,160,reported,71|72|73,3
+2024,48,TEXAS,,suppressed,,suppressed,,suppressed,74|75|76,3
+2024,51,VIRGINIA,4700,reported,540500,reported,115,reported,77|78|79,3
+2024,53,WASHINGTON,3000,reported,570000,reported,190,reported,80|81|82,3
+2024,55,WISCONSIN,3100,reported,496000,reported,160,reported,83|84|85,3
+2025,06,CALIFORNIA,4900,reported,1617000,reported,330,reported,2|3|4,3
+2025,17,ILLINOIS,14800,reported,5328000,reported,360,reported,5|6|7,3
+2025,18,INDIANA,7700,reported,1347500,reported,175,reported,8|9|10,3
+2025,26,MICHIGAN,5600,reported,1148000,reported,205,reported,11|12|13,3
+2025,36,NEW YORK,4500,reported,450000,reported,100,reported,14|15|16,3
+2025,37,NORTH CAROLINA,3900,reported,565500,reported,145,reported,17|18|19,3
+2025,39,OHIO,4000,reported,560000,reported,140,reported,20|21|22,3
+2025,41,OREGON,,suppressed,,suppressed,,suppressed,23|24|25,3
+2025,OTHER_STATES,OTHER STATES,6400,reported,1180000,reported,184.4,reported,26|27|28,3
+2025,42,PENNSYLVANIA,5400,reported,1053000,reported,195,reported,29|30|31,3
+2025,48,TEXAS,,suppressed,,suppressed,,suppressed,32|33|34,3
+2025,51,VIRGINIA,4700,reported,681500,reported,145,reported,35|36|37,3
+2025,53,WASHINGTON,3000,reported,420000,reported,140,reported,38|39|40,3
+2025,55,WISCONSIN,3200,reported,304000,reported,95,reported,41|42|43,3
